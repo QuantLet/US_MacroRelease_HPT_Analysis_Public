@@ -1,0 +1,2 @@
+sample,K,fitted_K,pooled,event_mean,tv,gain_vs_selected,ci_low,ci_high,test_dates,test_executions,training_grad_norm,training_min_ess,training_warnings,engine_converged,refresh_converged
+Eurex from 2021,6,7,1.1332775741407073,1.1527932344010952,0.16507246148344545,0.004043648120200558,-0.006323503518386553,0.013067183566568082,16,4653,8.766839386850245e-07,983.211047141528,0,True,True

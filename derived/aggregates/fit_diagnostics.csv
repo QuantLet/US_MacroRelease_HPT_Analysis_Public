@@ -1,0 +1,4 @@
+sample,K,retained_K,period,venue,test_start,train_events,test_events,train_trades,test_trades,training_converged,training_grad_norm,training_warnings,training_min_ess,passes_cv_reliability_gate,fixed_candidate,rapid,refresh_converged,min_hessian_eigenvalue,phi,engine_converged
+Eurex before 2021,6,4,eurex_before_2021,EUREX,2020-03-04,13,5,4389,1778,True,1.4775183453538283e-08,0,370.9134923626355,True,False,False,True,0.000187871108963152,0.7151363609326031,True
+Eurex from 2021,8,7,eurex_from_2021,EUREX,2024-12-02,62,16,17738,4653,True,9.897349230425966e-07,0,154.7793042284146,True,False,False,True,0.0007028068894772922,0.6389542219222045,True
+CME pooled,2,2,cme_full_80_20,CME,2024-08-01,100,25,38852,9913,True,1.2642061126932618e-07,0,1845.0131014308706,True,False,False,True,9.10837779985586,1.4735667515741173,True

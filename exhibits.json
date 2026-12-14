@@ -1,0 +1,83 @@
+{
+  "locations": {
+    "aggregate_results": "derived/aggregates",
+    "historical_audit": "derived/historical/final_model_k_audit.csv",
+    "restricted_intermediates": "derived/restricted/intermediates"
+  },
+  "tables": {
+    "arrival_scan": "arrival_scan",
+    "mirrored": "mirrored",
+    "placebo": "calendar_recurrence calendar_recurrence_dates",
+    "direction": "direction",
+    "surprise": "surprise_primary",
+    "families": "release_levels",
+    "markouts": "entry_markouts paired_outcomes entry_sensitivity",
+    "timing_samples": "fit_diagnostics",
+    "timing_scores": "timing_scores",
+    "break_scores": "common_break_model_scores break_model_scores",
+    "annual": "annual",
+    "calendar_maxima": "arrival_scan",
+    "calendar_economics": "control_pairs control_levels",
+    "calendar_pre": "control_pairs",
+    "family_markouts": "release_levels",
+    "family_adjusted": "release_comparisons",
+    "surprise_bins": "surprise_bins",
+    "clock_shifts": "clock_shifts clock_audit",
+    "surprise_checks": "surprise_robustness",
+    "direction_strata": "direction",
+    "signed_reg": "signed_flow",
+    "group_levels": "group_levels",
+    "group_surprise": "surprise_groups",
+    "group_pairs": "paired_outcomes",
+    "continuation_fit": "price_continuation",
+    "continuation": "price_continuation",
+    "legacy_price_continuation": "legacy_price_continuation",
+    "late_search": "late_search",
+    "late_fixed": "late_contrasts",
+    "late_controls": "late_contrasts",
+    "late_control_marks": "late_contrasts",
+    "components": "*_phases",
+    "amplitudes": "*_phases",
+    "modes": "*_modes",
+    "model_validation": "*_selection",
+    "fit_diagnostics": "fit_diagnostics",
+    "timing_sensitivity": "timing_sensitivity",
+    "deletion": "*_component_support_2",
+    "break_locations": "common_break_boundaries break_model_locations",
+    "break_transfer": "common_cross_series_timing_validation"
+  },
+  "figures": {
+    "release_date_delays": "trade_ledger event_index",
+    "surprise_bins": "surprise_bins",
+    "execution_rank": "rank_profile rank_blocks",
+    "timing_forecast_scores": "timing_scores timing_poisson_gains",
+    "timing_densities": "*_profiles timing_scores",
+    "price_continuation": "price_continuation_predictions price_continuation",
+    "legacy_price_continuation": "legacy_price_continuation"
+  },
+  "figure_suffixes": {
+    "legacy_price_continuation": ".png"
+  },
+  "text": {
+    "Sample and contract coverage": "ranking event_index trade_ledger",
+    "Clock and immediate pre-/post-release comparisons": "clock_audit mirrored prepost",
+    "Calendar-anchor economics and surprise checks": "control_pairs control_levels control_surprise",
+    "Historical price sign and conditional signed-flow robustness": "historical_price_sign signed_flow",
+    "Early-minus-later gross markouts and paired decay": "entry_sensitivity paired_outcomes entry_markouts",
+    "Fitted modes, training diagnostics, and absolute shape": "*_amplitude_filter *_modes *_profiles fit_diagnostics timing_sensitivity early_eurex_component_sensitivity cme_early_score_diagnostic",
+    "Break sensitivity, histogram comparison and cutoffs": "common_break_model_scores common_break_training_cv break_model_cv break_model_baselines"
+  },
+  "private_only_evidence": {
+    "trade_ledger": "Individual executions and recorded delays",
+    "event_index": "Release-level sample and timestamp metadata",
+    "event_panel": "Release-level outcomes used to calculate the group-level summary",
+    "calendar_recurrence_dates": "Release-level calendar matches",
+    "price_continuation_predictions": "Contract-level points and fitted predictions",
+    "control_*_coverage": "Release-by-anchor screening decisions"
+  },
+  "figures_requiring_core_inputs": [
+    "release_date_delays",
+    "price_continuation",
+    "legacy_price_continuation"
+  ]
+}

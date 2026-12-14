@@ -1,0 +1,247 @@
+sample,region,maximizing,eligible_dates,start_us,end_us,executions,dates_with_execution
+CME: all,focal,fixed,142,0.0,10.0,1396,122
+CME: all,mirrored,fixed,142,-10.0,0.0,0,0
+CME: all,next,fixed,142,10.0,20.0,128,47
+CME: all,before scan,trades,142,-4206.292,-4196.292,7,1
+CME: all,before scan,dates,142,-42500.094,-42490.094,5,4
+CME: all,after scan,trades,142,22.41,32.41,132,35
+CME: all,after scan,dates,142,10.018,20.018,128,47
+CME: before 2021,focal,fixed,36,0.0,10.0,483,34
+CME: before 2021,mirrored,fixed,36,-10.0,0.0,0,0
+CME: before 2021,next,fixed,36,10.0,20.0,24,11
+CME: before 2021,before scan,trades,36,-517.54,-507.54,6,1
+CME: before 2021,before scan,dates,36,-95692.27,-95682.27,2,2
+CME: before 2021,after scan,trades,36,21.844,31.844,44,12
+CME: before 2021,after scan,dates,36,20.808,30.808,43,12
+CME: from 2021,focal,fixed,106,0.0,10.0,913,88
+CME: from 2021,mirrored,fixed,106,-10.0,0.0,0,0
+CME: from 2021,next,fixed,106,10.0,20.0,104,36
+CME: from 2021,before scan,trades,106,-4206.292,-4196.292,7,1
+CME: from 2021,before scan,dates,106,-97195.178,-97185.178,3,3
+CME: from 2021,after scan,trades,106,10.018,20.018,104,36
+CME: from 2021,after scan,dates,106,10.018,20.018,104,36
+EUREX: all,focal,fixed,142,0.0,10.0,908,80
+EUREX: all,mirrored,fixed,142,-10.0,0.0,6,2
+EUREX: all,next,fixed,142,10.0,20.0,0,0
+EUREX: all,before scan,trades,142,-290.317,-280.317,10,1
+EUREX: all,before scan,dates,142,-79930.245,-79920.245,2,2
+EUREX: all,after scan,trades,142,414.475,424.475,58,31
+EUREX: all,after scan,dates,142,412.091,422.091,52,31
+EUREX: before 2021,focal,fixed,36,0.0,10.0,11,2
+EUREX: before 2021,mirrored,fixed,36,-10.0,0.0,0,0
+EUREX: before 2021,next,fixed,36,10.0,20.0,0,0
+EUREX: before 2021,before scan,trades,36,-290.317,-280.317,10,1
+EUREX: before 2021,before scan,dates,36,-62.317,-52.317,2,2
+EUREX: before 2021,after scan,trades,36,994.216,1004.216,33,5
+EUREX: before 2021,after scan,dates,36,1166.435,1176.435,24,8
+EUREX: from 2021,focal,fixed,106,0.0,10.0,897,78
+EUREX: from 2021,mirrored,fixed,106,-10.0,0.0,6,2
+EUREX: from 2021,next,fixed,106,10.0,20.0,0,0
+EUREX: from 2021,before scan,trades,106,-61284.861,-61274.861,7,1
+EUREX: from 2021,before scan,dates,106,-79930.245,-79920.245,2,2
+EUREX: from 2021,after scan,trades,106,246.274,256.274,53,24
+EUREX: from 2021,after scan,dates,106,233.615,243.615,43,29
+-1 day: offset-specific,focal,fixed,110,0.0,10.0,3,1
+-1 day: offset-specific,mirrored,fixed,110,-10.0,0.0,0,0
+-1 day: offset-specific,next,fixed,110,10.0,20.0,0,0
+-1 day: offset-specific,whole scan,trades,110,1890.816,1900.816,18,2
+-1 day: offset-specific,whole scan,dates,110,141.937,151.937,4,4
+-1 minute: offset-specific,focal,fixed,140,0.0,10.0,1,1
+-1 minute: offset-specific,mirrored,fixed,140,-10.0,0.0,0,0
+-1 minute: offset-specific,next,fixed,140,10.0,20.0,1,1
+-1 minute: offset-specific,whole scan,trades,140,-38230.8,-38220.8,6,1
+-1 minute: offset-specific,whole scan,dates,140,115.796,125.796,5,5
++1 minute: offset-specific,focal,fixed,140,0.0,10.0,0,0
++1 minute: offset-specific,mirrored,fixed,140,-10.0,0.0,0,0
++1 minute: offset-specific,next,fixed,140,10.0,20.0,0,0
++1 minute: offset-specific,whole scan,trades,140,-98677.539,-98667.539,9,1
++1 minute: offset-specific,whole scan,dates,140,67.319,77.319,5,4
++1 day: offset-specific,focal,fixed,118,0.0,10.0,0,0
++1 day: offset-specific,mirrored,fixed,118,-10.0,0.0,0,0
++1 day: offset-specific,next,fixed,118,10.0,20.0,0,0
++1 day: offset-specific,whole scan,trades,118,1202.894,1212.894,11,3
++1 day: offset-specific,whole scan,dates,118,7919.514,7929.514,6,5
++7 days: offset-specific,focal,fixed,140,0.0,10.0,8,1
++7 days: offset-specific,mirrored,fixed,140,-10.0,0.0,0,0
++7 days: offset-specific,next,fixed,140,10.0,20.0,0,0
++7 days: offset-specific,whole scan,trades,140,33930.73,33940.73,15,3
++7 days: offset-specific,whole scan,dates,140,7782.252,7792.252,8,6
+-1 day: common all,focal,fixed,110,0.0,10.0,3,1
+-1 day: common all,mirrored,fixed,110,-10.0,0.0,0,0
+-1 day: common all,next,fixed,110,10.0,20.0,0,0
+-1 day: common all,whole scan,trades,110,1890.816,1900.816,18,2
+-1 day: common all,whole scan,dates,110,141.937,151.937,4,4
+Release -1 day: common all,focal,fixed,110,0.0,10.0,634,59
+-1 minute: common all,focal,fixed,140,0.0,10.0,1,1
+-1 minute: common all,mirrored,fixed,140,-10.0,0.0,0,0
+-1 minute: common all,next,fixed,140,10.0,20.0,1,1
+-1 minute: common all,whole scan,trades,140,-38230.8,-38220.8,6,1
+-1 minute: common all,whole scan,dates,140,115.796,125.796,5,5
+Release -1 minute: common all,focal,fixed,140,0.0,10.0,896,79
++1 minute: common all,focal,fixed,140,0.0,10.0,0,0
++1 minute: common all,mirrored,fixed,140,-10.0,0.0,0,0
++1 minute: common all,next,fixed,140,10.0,20.0,0,0
++1 minute: common all,whole scan,trades,140,-98677.539,-98667.539,9,1
++1 minute: common all,whole scan,dates,140,67.319,77.319,5,4
+Release +1 minute: common all,focal,fixed,140,0.0,10.0,896,79
++1 day: common all,focal,fixed,118,0.0,10.0,0,0
++1 day: common all,mirrored,fixed,118,-10.0,0.0,0,0
++1 day: common all,next,fixed,118,10.0,20.0,0,0
++1 day: common all,whole scan,trades,118,1202.894,1212.894,11,3
++1 day: common all,whole scan,dates,118,7919.514,7929.514,6,5
+Release +1 day: common all,focal,fixed,118,0.0,10.0,719,63
++7 days: common all,focal,fixed,140,0.0,10.0,8,1
++7 days: common all,mirrored,fixed,140,-10.0,0.0,0,0
++7 days: common all,next,fixed,140,10.0,20.0,0,0
++7 days: common all,whole scan,trades,140,33930.73,33940.73,15,3
++7 days: common all,whole scan,dates,140,7782.252,7792.252,8,6
+Release +7 days: common all,focal,fixed,140,0.0,10.0,896,79
+Controls: common all,focal,fixed,140,0.0,10.0,12,3
+Controls: common all,mirrored,fixed,140,-10.0,0.0,0,0
+Controls: common all,next,fixed,140,10.0,20.0,1,1
+Controls: common all,whole scan,trades,140,1202.894,1212.894,22,6
+Controls: common all,whole scan,dates,140,141.937,151.937,13,13
+-1 day: common before 2021,focal,fixed,26,0.0,10.0,0,0
+-1 day: common before 2021,mirrored,fixed,26,-10.0,0.0,0,0
+-1 day: common before 2021,next,fixed,26,10.0,20.0,0,0
+-1 day: common before 2021,whole scan,trades,26,1202.894,1212.894,9,1
+-1 day: common before 2021,whole scan,dates,26,7425.266,7435.266,2,2
+Release -1 day: common before 2021,focal,fixed,26,0.0,10.0,2,1
+-1 minute: common before 2021,focal,fixed,36,0.0,10.0,0,0
+-1 minute: common before 2021,mirrored,fixed,36,-10.0,0.0,0,0
+-1 minute: common before 2021,next,fixed,36,10.0,20.0,0,0
+-1 minute: common before 2021,whole scan,trades,36,235.836,245.836,5,4
+-1 minute: common before 2021,whole scan,dates,36,235.836,245.836,5,4
+Release -1 minute: common before 2021,focal,fixed,36,0.0,10.0,11,2
++1 minute: common before 2021,focal,fixed,36,0.0,10.0,0,0
++1 minute: common before 2021,mirrored,fixed,36,-10.0,0.0,0,0
++1 minute: common before 2021,next,fixed,36,10.0,20.0,0,0
++1 minute: common before 2021,whole scan,trades,36,-10409.903,-10399.903,7,1
++1 minute: common before 2021,whole scan,dates,36,22820.07,22830.07,2,2
+Release +1 minute: common before 2021,focal,fixed,36,0.0,10.0,11,2
++1 day: common before 2021,focal,fixed,32,0.0,10.0,0,0
++1 day: common before 2021,mirrored,fixed,32,-10.0,0.0,0,0
++1 day: common before 2021,next,fixed,32,10.0,20.0,0,0
++1 day: common before 2021,whole scan,trades,32,1202.894,1212.894,10,2
++1 day: common before 2021,whole scan,dates,32,7926.646,7936.646,4,3
+Release +1 day: common before 2021,focal,fixed,32,0.0,10.0,11,2
++7 days: common before 2021,focal,fixed,36,0.0,10.0,0,0
++7 days: common before 2021,mirrored,fixed,36,-10.0,0.0,0,0
++7 days: common before 2021,next,fixed,36,10.0,20.0,0,0
++7 days: common before 2021,whole scan,trades,36,8658.771,8668.771,9,1
++7 days: common before 2021,whole scan,dates,36,8928.908,8938.908,4,4
+Release +7 days: common before 2021,focal,fixed,36,0.0,10.0,11,2
+Controls: common before 2021,focal,fixed,36,0.0,10.0,0,0
+Controls: common before 2021,mirrored,fixed,36,-10.0,0.0,0,0
+Controls: common before 2021,next,fixed,36,10.0,20.0,0,0
+Controls: common before 2021,whole scan,trades,36,1196.971,1206.971,20,4
+Controls: common before 2021,whole scan,dates,36,7926.646,7936.646,7,6
+-1 day: common from 2021,focal,fixed,84,0.0,10.0,3,1
+-1 day: common from 2021,mirrored,fixed,84,-10.0,0.0,0,0
+-1 day: common from 2021,next,fixed,84,10.0,20.0,0,0
+-1 day: common from 2021,whole scan,trades,84,1890.816,1900.816,18,2
+-1 day: common from 2021,whole scan,dates,84,141.937,151.937,4,4
+Release -1 day: common from 2021,focal,fixed,84,0.0,10.0,632,58
+-1 minute: common from 2021,focal,fixed,104,0.0,10.0,1,1
+-1 minute: common from 2021,mirrored,fixed,104,-10.0,0.0,0,0
+-1 minute: common from 2021,next,fixed,104,10.0,20.0,1,1
+-1 minute: common from 2021,whole scan,trades,104,-38230.8,-38220.8,6,1
+-1 minute: common from 2021,whole scan,dates,104,78.859,88.859,3,3
+Release -1 minute: common from 2021,focal,fixed,104,0.0,10.0,885,77
++1 minute: common from 2021,focal,fixed,104,0.0,10.0,0,0
++1 minute: common from 2021,mirrored,fixed,104,-10.0,0.0,0,0
++1 minute: common from 2021,next,fixed,104,10.0,20.0,0,0
++1 minute: common from 2021,whole scan,trades,104,-98677.539,-98667.539,9,1
++1 minute: common from 2021,whole scan,dates,104,67.319,77.319,5,4
+Release +1 minute: common from 2021,focal,fixed,104,0.0,10.0,885,77
++1 day: common from 2021,focal,fixed,86,0.0,10.0,0,0
++1 day: common from 2021,mirrored,fixed,86,-10.0,0.0,0,0
++1 day: common from 2021,next,fixed,86,10.0,20.0,0,0
++1 day: common from 2021,whole scan,trades,86,6643.701,6653.701,9,2
++1 day: common from 2021,whole scan,dates,86,10025.854,10035.854,8,5
+Release +1 day: common from 2021,focal,fixed,86,0.0,10.0,708,61
++7 days: common from 2021,focal,fixed,104,0.0,10.0,8,1
++7 days: common from 2021,mirrored,fixed,104,-10.0,0.0,0,0
++7 days: common from 2021,next,fixed,104,10.0,20.0,0,0
++7 days: common from 2021,whole scan,trades,104,33930.73,33940.73,15,3
++7 days: common from 2021,whole scan,dates,104,119.353,129.353,4,4
+Release +7 days: common from 2021,focal,fixed,104,0.0,10.0,885,77
+Controls: common from 2021,focal,fixed,104,0.0,10.0,12,3
+Controls: common from 2021,mirrored,fixed,104,-10.0,0.0,0,0
+Controls: common from 2021,next,fixed,104,10.0,20.0,1,1
+Controls: common from 2021,whole scan,trades,104,1890.816,1900.816,18,2
+Controls: common from 2021,whole scan,dates,104,141.937,151.937,11,11
+Release: five-way full,focal,fixed,88,0.0,10.0,457,43
+Release: five-way full,mirrored,fixed,88,-10.0,0.0,1,1
+Release: five-way full,next,fixed,88,10.0,20.0,0,0
+Release: five-way full,before scan,trades,88,-290.317,-280.317,10,1
+Release: five-way full,before scan,dates,88,-68306.794,-68296.794,2,2
+Release: five-way full,after scan,trades,88,1056.58,1066.58,38,14
+Release: five-way full,after scan,dates,88,879.274,889.274,30,20
+Controls: five-way full,focal,fixed,88,0.0,10.0,1,1
+Controls: five-way full,mirrored,fixed,88,-10.0,0.0,0,0
+Controls: five-way full,next,fixed,88,10.0,20.0,1,1
+Controls: five-way full,whole scan,trades,88,1196.971,1206.971,12,4
+Controls: five-way full,whole scan,dates,88,141.937,151.937,8,8
+-1 day: five-way full,focal,fixed,88,0.0,10.0,0,0
+-1 day: five-way full,mirrored,fixed,88,-10.0,0.0,0,0
+-1 day: five-way full,next,fixed,88,10.0,20.0,0,0
+-1 day: five-way full,whole scan,trades,88,1202.894,1212.894,10,2
+-1 day: five-way full,whole scan,dates,88,141.937,151.937,4,4
+-1 minute: five-way full,focal,fixed,88,0.0,10.0,1,1
+-1 minute: five-way full,mirrored,fixed,88,-10.0,0.0,0,0
+-1 minute: five-way full,next,fixed,88,10.0,20.0,1,1
+-1 minute: five-way full,whole scan,trades,88,-38230.8,-38220.8,6,1
+-1 minute: five-way full,whole scan,dates,88,121.346,131.346,3,3
++1 minute: five-way full,focal,fixed,88,0.0,10.0,0,0
++1 minute: five-way full,mirrored,fixed,88,-10.0,0.0,0,0
++1 minute: five-way full,next,fixed,88,10.0,20.0,0,0
++1 minute: five-way full,whole scan,trades,88,-98677.539,-98667.539,9,1
++1 minute: five-way full,whole scan,dates,88,36452.674,36462.674,4,3
++1 day: five-way full,focal,fixed,88,0.0,10.0,0,0
++1 day: five-way full,mirrored,fixed,88,-10.0,0.0,0,0
++1 day: five-way full,next,fixed,88,10.0,20.0,0,0
++1 day: five-way full,whole scan,trades,88,10022.293,10032.293,8,3
++1 day: five-way full,whole scan,dates,88,7919.514,7929.514,5,4
++7 days: five-way full,focal,fixed,88,0.0,10.0,0,0
++7 days: five-way full,mirrored,fixed,88,-10.0,0.0,0,0
++7 days: five-way full,next,fixed,88,10.0,20.0,0,0
++7 days: five-way full,whole scan,trades,88,12881.915,12891.915,11,2
++7 days: five-way full,whole scan,dates,88,8928.908,8938.908,5,5
+Release: five-way later common,focal,fixed,66,0.0,10.0,455,42
+Release: five-way later common,mirrored,fixed,66,-10.0,0.0,1,1
+Release: five-way later common,next,fixed,66,10.0,20.0,0,0
+Release: five-way later common,before scan,trades,66,-2422.681,-2412.681,3,1
+Release: five-way later common,before scan,dates,66,-53905.508,-53895.508,2,2
+Release: five-way later common,after scan,trades,66,1081.114,1091.114,36,8
+Release: five-way later common,after scan,dates,66,400.092,410.092,25,18
+Controls: five-way later common,focal,fixed,66,0.0,10.0,1,1
+Controls: five-way later common,mirrored,fixed,66,-10.0,0.0,0,0
+Controls: five-way later common,next,fixed,66,10.0,20.0,1,1
+Controls: five-way later common,whole scan,trades,66,12881.915,12891.915,11,2
+Controls: five-way later common,whole scan,dates,66,141.937,151.937,7,7
+-1 day: five-way later common,focal,fixed,66,0.0,10.0,0,0
+-1 day: five-way later common,mirrored,fixed,66,-10.0,0.0,0,0
+-1 day: five-way later common,next,fixed,66,10.0,20.0,0,0
+-1 day: five-way later common,whole scan,trades,66,1895.023,1905.023,10,1
+-1 day: five-way later common,whole scan,dates,66,141.937,151.937,4,4
+-1 minute: five-way later common,focal,fixed,66,0.0,10.0,1,1
+-1 minute: five-way later common,mirrored,fixed,66,-10.0,0.0,0,0
+-1 minute: five-way later common,next,fixed,66,10.0,20.0,1,1
+-1 minute: five-way later common,whole scan,trades,66,-38230.8,-38220.8,6,1
+-1 minute: five-way later common,whole scan,dates,66,121.346,131.346,2,2
++1 minute: five-way later common,focal,fixed,66,0.0,10.0,0,0
++1 minute: five-way later common,mirrored,fixed,66,-10.0,0.0,0,0
++1 minute: five-way later common,next,fixed,66,10.0,20.0,0,0
++1 minute: five-way later common,whole scan,trades,66,-98677.539,-98667.539,9,1
++1 minute: five-way later common,whole scan,dates,66,36452.674,36462.674,4,3
++1 day: five-way later common,focal,fixed,66,0.0,10.0,0,0
++1 day: five-way later common,mirrored,fixed,66,-10.0,0.0,0,0
++1 day: five-way later common,next,fixed,66,10.0,20.0,0,0
++1 day: five-way later common,whole scan,trades,66,10022.293,10032.293,8,3
++1 day: five-way later common,whole scan,dates,66,1073.225,1083.225,3,3
++7 days: five-way later common,focal,fixed,66,0.0,10.0,0,0
++7 days: five-way later common,mirrored,fixed,66,-10.0,0.0,0,0
++7 days: five-way later common,next,fixed,66,10.0,20.0,0,0
++7 days: five-way later common,whole scan,trades,66,12881.915,12891.915,11,2
++7 days: five-way later common,whole scan,dates,66,9686.21,9696.21,5,4

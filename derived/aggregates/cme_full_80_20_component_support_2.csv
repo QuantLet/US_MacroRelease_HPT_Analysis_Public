@@ -1,0 +1,5 @@
+sample,folds,events,components,cv_event_mean_bits,cv_difference_vs_best,paired_se,best_components,one_se_components
+all saved folds,10,100,1,-0.0513736951566332,-0.4612858047675733,0.03945698357125836,2,2
+all saved folds,10,100,2,0.40991210961094005,0.0,0.0,2,2
+gradient-passing folds,10,100,1,-0.0513736951566332,-0.4612858047675733,0.03945698357125836,2,2
+gradient-passing folds,10,100,2,0.40991210961094005,0.0,0.0,2,2

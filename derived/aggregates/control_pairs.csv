@@ -1,0 +1,361 @@
+comparison,unit,total_dates,dates_used,estimate,ci_low,ci_high,offset,cohort,actual_slice,control_slice
+release minus anchor,count,110,110,180.64545454545456,151.89000000000001,208.98613636363638,-1 day,offset-specific,100ms,100ms
+release minus anchor,notional_m,110,110,346.3527047045455,282.1288782403409,414.95372354375013,-1 day,offset-specific,100ms,100ms
+release minus anchor,markout_bps,110,94,0.8933616852859136,0.26670264563076634,1.4820481204602853,-1 day,offset-specific,100ms,100ms
+release minus anchor,arrival,110,110,11.818181818181818,5.454545454545454,19.09090909090909,-1 day,offset-specific,100ms,100ms
+release minus anchor,count,110,110,0.6636363636363637,-1.1638636363636363,2.590909090909091,-1 day,offset-specific,pre,pre
+release minus anchor,notional_m,110,110,5.642717340909091,-0.9032488801136362,15.172204028409089,-1 day,offset-specific,pre,pre
+release minus anchor,markout_bps,110,18,4.719238647692491,1.1747433224748167,8.85987511950697,-1 day,offset-specific,pre,pre
+release minus anchor,arrival,110,110,0.0,-12.727272727272727,12.727272727272727,-1 day,offset-specific,pre,pre
+release minus anchor,count,110,110,-14.136363636363637,-20.854545454545455,-8.89090909090909,-1 day,offset-specific,pre,100ms
+release minus anchor,notional_m,110,110,-7.872470363636364,-17.839074432386358,2.6878430499999983,-1 day,offset-specific,pre,100ms
+release minus anchor,markout_bps,110,35,1.4472302846405405,-0.8832547508353128,3.908464662323305,-1 day,offset-specific,pre,100ms
+release minus anchor,arrival,110,110,-47.27272727272727,-58.18181818181818,-36.36363636363637,-1 day,offset-specific,pre,100ms
+release minus anchor,count,110,110,5.736363636363636,4.427272727272728,7.127272727272727,-1 day,offset-specific,10us,10us
+release minus anchor,notional_m,110,110,120.31656922727275,86.16586286931819,157.67640237045455,-1 day,offset-specific,10us,10us
+release minus anchor,markout_bps,110,1,6.569190594540871,,,-1 day,offset-specific,10us,10us
+release minus anchor,arrival,110,110,52.72727272727273,43.63636363636363,61.81818181818182,-1 day,offset-specific,10us,10us
+release minus anchor,count,110,110,5.863636363636363,4.536136363636364,7.172727272727273,-1 day,offset-specific,100us,100us
+release minus anchor,notional_m,110,110,120.750702,86.14847869659091,158.16591371477278,-1 day,offset-specific,100us,100us
+release minus anchor,markout_bps,110,2,1.6101754503385193,,,-1 day,offset-specific,100us,100us
+release minus anchor,arrival,110,110,56.36363636363637,47.25000000000001,65.45454545454545,-1 day,offset-specific,100us,100us
+release minus anchor,count,110,110,51.18181818181818,39.66340909090909,63.58204545454545,-1 day,offset-specific,1to10,1to10
+release minus anchor,notional_m,110,110,75.25130752272727,53.77750372500002,100.08637761363639,-1 day,offset-specific,1to10,1to10
+release minus anchor,markout_bps,110,49,1.0660426921862034,-0.8354854691245114,2.691847000018315,-1 day,offset-specific,1to10,1to10
+release minus anchor,arrival,110,110,29.09090909090909,18.181818181818183,40.0,-1 day,offset-specific,1to10,1to10
+release minus anchor,count,140,140,209.7357142857143,182.77410714285716,234.92178571428573,-1 minute,offset-specific,100ms,100ms
+release minus anchor,notional_m,140,140,397.1094682142857,335.533965228125,461.35399908258927,-1 minute,offset-specific,100ms,100ms
+release minus anchor,markout_bps,140,113,0.75756975514783,0.283108206285269,1.2135404805413992,-1 minute,offset-specific,100ms,100ms
+release minus anchor,arrival,140,140,13.571428571428571,7.857142857142857,20.0,-1 minute,offset-specific,100ms,100ms
+release minus anchor,count,140,140,2.0428571428571427,0.2926785714285715,4.257321428571429,-1 minute,offset-specific,pre,pre
+release minus anchor,notional_m,140,140,4.857620803571428,-0.546890009375,12.483929184375,-1 minute,offset-specific,pre,pre
+release minus anchor,markout_bps,140,10,-0.4466095701779116,-4.294202959536007,3.185972123611207,-1 minute,offset-specific,pre,pre
+release minus anchor,arrival,140,140,16.428571428571427,5.714285714285714,27.142857142857142,-1 minute,offset-specific,pre,pre
+release minus anchor,count,140,140,-0.6928571428571428,-2.5142857142857142,1.5575000000000012,-1 minute,offset-specific,pre,100ms
+release minus anchor,notional_m,140,140,2.467081285714285,-3.087872553571429,10.125359885714285,-1 minute,offset-specific,pre,100ms
+release minus anchor,markout_bps,140,40,0.7858719191511245,-1.3910825650365086,2.956697756996018,-1 minute,offset-specific,pre,100ms
+release minus anchor,arrival,140,140,-47.142857142857146,-57.142857142857146,-37.142857142857146,-1 minute,offset-specific,pre,100ms
+release minus anchor,count,140,140,6.392857142857143,5.185714285714286,7.6571428571428575,-1 minute,offset-specific,10us,10us
+release minus anchor,notional_m,140,140,131.353119,98.70583457321429,166.08691576964287,-1 minute,offset-specific,10us,10us
+release minus anchor,markout_bps,140,1,-0.7774766483797626,,,-1 minute,offset-specific,10us,10us
+release minus anchor,arrival,140,140,55.714285714285715,47.142857142857146,64.28571428571429,-1 minute,offset-specific,10us,10us
+release minus anchor,count,140,140,6.478571428571429,5.307142857142857,7.728571428571429,-1 minute,offset-specific,100us,100us
+release minus anchor,notional_m,140,140,131.68779107142856,100.25377867321428,165.93295660625,-1 minute,offset-specific,100us,100us
+release minus anchor,markout_bps,140,6,1.701410269972509,,,-1 minute,offset-specific,100us,100us
+release minus anchor,arrival,140,140,55.0,46.42857142857143,62.857142857142854,-1 minute,offset-specific,100us,100us
+release minus anchor,count,140,140,61.49285714285714,50.48517857142858,72.91642857142858,-1 minute,offset-specific,1to10,1to10
+release minus anchor,notional_m,140,140,87.11224041071429,67.21259201250001,109.80007404062502,-1 minute,offset-specific,1to10,1to10
+release minus anchor,markout_bps,140,23,0.38837055338170007,-1.0311188754386127,1.9007159435842738,-1 minute,offset-specific,1to10,1to10
+release minus anchor,arrival,140,140,69.28571428571429,60.714285714285715,77.14285714285714,-1 minute,offset-specific,1to10,1to10
+release minus anchor,count,140,140,205.06428571428572,178.71410714285716,231.56589285714287,+1 minute,offset-specific,100ms,100ms
+release minus anchor,notional_m,140,140,393.32856950000007,332.287492109375,459.41456477857145,+1 minute,offset-specific,100ms,100ms
+release minus anchor,markout_bps,140,115,0.5086245093567954,-0.0486085652754768,1.0488556389707215,+1 minute,offset-specific,100ms,100ms
+release minus anchor,arrival,140,140,15.0,9.285714285714286,20.714285714285715,+1 minute,offset-specific,100ms,100ms
+release minus anchor,count,140,140,0.5428571428571428,-1.4858928571428571,2.914285714285714,+1 minute,offset-specific,pre,pre
+release minus anchor,notional_m,140,140,4.434838767857143,-0.7449706142857142,12.059759978125003,+1 minute,offset-specific,pre,pre
+release minus anchor,markout_bps,140,22,2.70371642875015,-0.8901512945128717,5.979408638809119,+1 minute,offset-specific,pre,pre
+release minus anchor,arrival,140,140,-4.285714285714286,-15.714285714285714,7.142857142857143,+1 minute,offset-specific,pre,pre
+release minus anchor,count,140,140,-5.364285714285714,-7.693035714285714,-2.75,+1 minute,offset-specific,pre,100ms
+release minus anchor,notional_m,140,140,-1.313817428571429,-7.602526802678573,6.749752005357144,+1 minute,offset-specific,pre,100ms
+release minus anchor,markout_bps,140,45,1.0354392869659588,-1.2294705688914895,3.1293955567305622,+1 minute,offset-specific,pre,100ms
+release minus anchor,arrival,140,140,-45.714285714285715,-55.0,-36.42857142857143,+1 minute,offset-specific,pre,100ms
+release minus anchor,count,140,140,6.4,5.2,7.685714285714286,+1 minute,offset-specific,10us,10us
+release minus anchor,notional_m,140,140,131.35568871428572,99.22611423303572,164.79238465535713,+1 minute,offset-specific,10us,10us
+release minus anchor,markout_bps,140,0,,,,+1 minute,offset-specific,10us,10us
+release minus anchor,arrival,140,140,56.42857142857143,47.857142857142854,64.28571428571429,+1 minute,offset-specific,10us,10us
+release minus anchor,count,140,140,6.442857142857143,5.292857142857143,7.65,+1 minute,offset-specific,100us,100us
+release minus anchor,notional_m,140,140,131.63867992857143,100.83498920535713,165.28410519642858,+1 minute,offset-specific,100us,100us
+release minus anchor,markout_bps,140,7,4.816130939574861,,,+1 minute,offset-specific,100us,100us
+release minus anchor,arrival,140,140,55.0,46.42857142857143,62.857142857142854,+1 minute,offset-specific,100us,100us
+release minus anchor,count,140,140,61.0,50.306607142857146,72.43589285714286,+1 minute,offset-specific,1to10,1to10
+release minus anchor,notional_m,140,140,86.79329673214285,66.24510308794643,108.93573300982145,+1 minute,offset-specific,1to10,1to10
+release minus anchor,markout_bps,140,33,-0.7187455135762306,-3.215739448853929,1.2503675506269698,+1 minute,offset-specific,1to10,1to10
+release minus anchor,arrival,140,140,61.42857142857143,52.857142857142854,70.0,+1 minute,offset-specific,1to10,1to10
+release minus anchor,count,118,118,193.6864406779661,163.79237288135593,223.81483050847459,+1 day,offset-specific,100ms,100ms
+release minus anchor,notional_m,118,118,371.3878567372881,304.8157865810381,441.5726670873941,+1 day,offset-specific,100ms,100ms
+release minus anchor,markout_bps,118,108,0.9437475308207947,0.3671914647563823,1.4867678181574708,+1 day,offset-specific,100ms,100ms
+release minus anchor,arrival,118,118,6.779661016949152,1.694915254237288,11.864406779661017,+1 day,offset-specific,100ms,100ms
+release minus anchor,count,118,118,1.7203389830508475,-0.06800847457627111,4.169703389830509,+1 day,offset-specific,pre,pre
+release minus anchor,notional_m,118,118,3.6908718644067804,0.4368197685381356,9.350613900953391,+1 day,offset-specific,pre,pre
+release minus anchor,markout_bps,118,13,4.077103190760838,0.04914373101670507,9.12143193791087,+1 day,offset-specific,pre,pre
+release minus anchor,arrival,118,118,3.389830508474576,-9.322033898305085,16.10169491525424,+1 day,offset-specific,pre,pre
+release minus anchor,count,118,118,-11.974576271186441,-19.110169491525422,-6.482415254237286,+1 day,offset-specific,pre,100ms
+release minus anchor,notional_m,118,118,-7.425141631355932,-15.039881603813562,0.5257192637711867,+1 day,offset-specific,pre,100ms
+release minus anchor,markout_bps,118,39,1.5645432044591014,-0.12112919676188842,3.3226962362550405,+1 day,offset-specific,pre,100ms
+release minus anchor,arrival,118,118,-54.23728813559322,-64.40677966101696,-44.067796610169495,+1 day,offset-specific,pre,100ms
+release minus anchor,count,118,118,6.093220338983051,4.813559322033898,7.440677966101695,+1 day,offset-specific,10us,10us
+release minus anchor,notional_m,118,118,122.26689296610171,89.58403891419492,159.2255165264831,+1 day,offset-specific,10us,10us
+release minus anchor,markout_bps,118,0,,,,+1 day,offset-specific,10us,10us
+release minus anchor,arrival,118,118,53.389830508474574,44.067796610169495,61.86440677966102,+1 day,offset-specific,10us,10us
+release minus anchor,count,118,118,6.237288135593221,4.923728813559322,7.635593220338983,+1 day,offset-specific,100us,100us
+release minus anchor,notional_m,118,118,122.67551127118647,88.3734294375,158.91142018220341,+1 day,offset-specific,100us,100us
+release minus anchor,markout_bps,118,1,-8.06602953872325,,,+1 day,offset-specific,100us,100us
+release minus anchor,arrival,118,118,56.779661016949156,48.283898305084755,66.10169491525424,+1 day,offset-specific,100us,100us
+release minus anchor,count,118,118,57.54237288135593,45.55084745762712,70.45847457627119,+1 day,offset-specific,1to10,1to10
+release minus anchor,notional_m,118,118,82.07786383474577,61.13663171875,106.47413664512713,+1 day,offset-specific,1to10,1to10
+release minus anchor,markout_bps,118,51,0.6754600657535599,-0.3244976345794861,1.6729320137177712,+1 day,offset-specific,1to10,1to10
+release minus anchor,arrival,118,118,35.59322033898305,24.576271186440678,45.76271186440678,+1 day,offset-specific,1to10,1to10
+release minus anchor,count,140,140,188.22142857142856,161.40625,214.98035714285714,+7 days,offset-specific,100ms,100ms
+release minus anchor,notional_m,140,140,374.7197436071429,313.3184573272322,439.425979025,+7 days,offset-specific,100ms,100ms
+release minus anchor,markout_bps,140,124,0.38924351767536153,-0.222566721316231,0.9826859108915675,+7 days,offset-specific,100ms,100ms
+release minus anchor,arrival,140,140,9.285714285714286,4.285714285714286,14.285714285714286,+7 days,offset-specific,100ms,100ms
+release minus anchor,count,140,140,1.9642857142857142,0.4069642857142858,3.9857142857142858,+7 days,offset-specific,pre,pre
+release minus anchor,notional_m,140,140,5.058766625,-0.09308587276785704,12.37024457857143,+7 days,offset-specific,pre,pre
+release minus anchor,markout_bps,140,17,3.678934592084861,0.3281985817429822,7.365758143806637,+7 days,offset-specific,pre,pre
+release minus anchor,arrival,140,140,5.0,-5.714285714285714,15.714285714285714,+7 days,offset-specific,pre,pre
+release minus anchor,count,140,140,-22.207142857142856,-32.036071428571425,-14.485535714285714,+7 days,offset-specific,pre,100ms
+release minus anchor,notional_m,140,140,-19.922643321428573,-33.84335361607143,-7.155250448214287,+7 days,offset-specific,pre,100ms
+release minus anchor,markout_bps,140,47,0.3491033871523234,-1.6565960196510339,2.4261135594226637,+7 days,offset-specific,pre,100ms
+release minus anchor,arrival,140,140,-51.42857142857143,-60.714285714285715,-42.142857142857146,+7 days,offset-specific,pre,100ms
+release minus anchor,count,140,140,6.3428571428571425,5.128392857142858,7.535714285714286,+7 days,offset-specific,10us,10us
+release minus anchor,notional_m,140,140,131.34303500000001,99.71604123392856,165.2607699642857,+7 days,offset-specific,10us,10us
+release minus anchor,markout_bps,140,1,-0.2264807125533449,,,+7 days,offset-specific,10us,10us
+release minus anchor,arrival,140,140,55.714285714285715,47.142857142857146,63.57142857142857,+7 days,offset-specific,10us,10us
+release minus anchor,count,140,140,6.428571428571429,5.164285714285715,7.678750000000001,+7 days,offset-specific,100us,100us
+release minus anchor,notional_m,140,140,131.66615067857143,98.41582006964286,166.8551178294643,+7 days,offset-specific,100us,100us
+release minus anchor,markout_bps,140,2,-6.372499356559162,,,+7 days,offset-specific,100us,100us
+release minus anchor,arrival,140,140,55.714285714285715,46.42857142857143,64.28571428571429,+7 days,offset-specific,100us,100us
+release minus anchor,count,140,140,57.378571428571426,45.95642857142857,69.00821428571429,+7 days,offset-specific,1to10,1to10
+release minus anchor,notional_m,140,140,81.3426047857143,60.49774649464286,103.34626536250002,+7 days,offset-specific,1to10,1to10
+release minus anchor,markout_bps,140,59,-0.9329411777069869,-2.6842411750038155,0.5684811797144128,+7 days,offset-specific,1to10,1to10
+release minus anchor,arrival,140,140,31.428571428571427,20.714285714285715,42.142857142857146,+7 days,offset-specific,1to10,1to10
+release minus anchor,count,88,88,168.8181818181818,136.32585227272727,200.9252840909091,-1 day,five-way full,100ms,100ms
+release minus anchor,notional_m,88,88,312.2433961931818,249.03413370738636,383.8209710191761,-1 day,five-way full,100ms,100ms
+release minus anchor,markout_bps,88,75,0.7885550793604454,0.042992108748108694,1.4961443146363056,-1 day,five-way full,100ms,100ms
+release minus anchor,arrival,88,88,11.363636363636363,4.545454545454546,19.318181818181817,-1 day,five-way full,100ms,100ms
+release minus anchor,count,88,88,0.045454545454545456,-1.7727272727272727,2.0,-1 day,five-way full,pre,pre
+release minus anchor,notional_m,88,88,2.954820369318183,-1.6214069332386365,10.942278248579548,-1 day,five-way full,pre,pre
+release minus anchor,markout_bps,88,14,4.626232142273112,0.6688792165486034,9.171090708843312,-1 day,five-way full,pre,pre
+release minus anchor,arrival,88,88,0.0,-13.664772727272718,14.772727272727273,-1 day,five-way full,pre,pre
+release minus anchor,count,88,88,-15.659090909090908,-23.65909090909091,-9.499715909090908,-1 day,five-way full,pre,100ms
+release minus anchor,notional_m,88,88,-10.651704886363637,-19.745539308238637,-0.33448438210227155,-1 day,five-way full,pre,100ms
+release minus anchor,markout_bps,88,28,2.076319628880165,-0.18012236669654258,4.603781174197689,-1 day,five-way full,pre,100ms
+release minus anchor,arrival,88,88,-47.72727272727273,-60.22727272727273,-35.198863636363534,-1 day,five-way full,pre,100ms
+release minus anchor,count,88,88,5.193181818181818,3.772727272727273,6.7272727272727275,-1 day,five-way full,10us,10us
+release minus anchor,notional_m,88,88,106.05369232954546,71.44977556107955,145.39348748153412,-1 day,five-way full,10us,10us
+release minus anchor,markout_bps,88,0,,,,-1 day,five-way full,10us,10us
+release minus anchor,arrival,88,88,48.86363636363637,38.63636363636363,59.09090909090909,-1 day,five-way full,10us,10us
+release minus anchor,count,88,88,5.3522727272727275,3.977272727272727,6.806818181818182,-1 day,five-way full,100us,100us
+release minus anchor,notional_m,88,88,106.59635829545455,70.692949203125,143.7762084786932,-1 day,five-way full,100us,100us
+release minus anchor,markout_bps,88,1,-3.348839693863832,,,-1 day,five-way full,100us,100us
+release minus anchor,arrival,88,88,53.40909090909091,43.18181818181818,63.63636363636363,-1 day,five-way full,100us,100us
+release minus anchor,count,88,88,47.56818181818182,35.13494318181818,60.87528409090909,-1 day,five-way full,1to10,1to10
+release minus anchor,notional_m,88,88,69.24506241477273,45.67382210795454,97.71847906178978,-1 day,five-way full,1to10,1to10
+release minus anchor,markout_bps,88,38,0.5302006045304012,-1.725602363570003,2.419737179299778,-1 day,five-way full,1to10,1to10
+release minus anchor,arrival,88,88,29.545454545454547,17.045454545454547,42.04545454545455,-1 day,five-way full,1to10,1to10
+release minus anchor,count,88,88,183.32954545454547,152.6525568181818,216.59176136363638,-1 minute,five-way full,100ms,100ms
+release minus anchor,notional_m,88,88,324.5005541761364,257.0595954083807,398.25092953267045,-1 minute,five-way full,100ms,100ms
+release minus anchor,markout_bps,88,68,0.5547733370140273,-0.09037828466416122,1.1628338109233614,-1 minute,five-way full,100ms,100ms
+release minus anchor,arrival,88,88,14.772727272727273,6.818181818181818,22.727272727272727,-1 minute,five-way full,100ms,100ms
+release minus anchor,count,88,88,0.9659090909090909,-0.4661931818181817,2.7045454545454546,-1 minute,five-way full,pre,pre
+release minus anchor,notional_m,88,88,3.6140394602272736,-0.745783752840909,11.323624414062504,-1 minute,five-way full,pre,pre
+release minus anchor,markout_bps,88,6,1.151853917575515,,,-1 minute,five-way full,pre,pre
+release minus anchor,arrival,88,88,14.772727272727273,1.1363636363636365,28.40909090909091,-1 minute,five-way full,pre,pre
+release minus anchor,count,88,88,-1.1477272727272727,-2.6136363636363638,0.5795454545454546,-1 minute,five-way full,pre,100ms
+release minus anchor,notional_m,88,88,1.605453096590908,-3.308317894176136,9.446706028409094,-1 minute,five-way full,pre,100ms
+release minus anchor,markout_bps,88,24,0.699739468249633,-2.059607209511216,3.405619540552482,-1 minute,five-way full,pre,100ms
+release minus anchor,arrival,88,88,-44.31818181818182,-57.95454545454545,-30.681818181818183,-1 minute,five-way full,pre,100ms
+release minus anchor,count,88,88,5.181818181818182,3.7838068181818185,6.7272727272727275,-1 minute,five-way full,10us,10us
+release minus anchor,notional_m,88,88,106.04960414772728,69.96438240482955,145.64651904829546,-1 minute,five-way full,10us,10us
+release minus anchor,markout_bps,88,1,-0.7774766483797626,,,-1 minute,five-way full,10us,10us
+release minus anchor,arrival,88,88,47.72727272727273,37.5,57.95454545454545,-1 minute,five-way full,10us,10us
+release minus anchor,count,88,88,5.318181818181818,3.909090909090909,6.806818181818182,-1 minute,five-way full,100us,100us
+release minus anchor,notional_m,88,88,106.58201852272727,70.97891572017045,145.6188091775568,-1 minute,five-way full,100us,100us
+release minus anchor,markout_bps,88,3,1.3819618209529938,,,-1 minute,five-way full,100us,100us
+release minus anchor,arrival,88,88,50.0,38.63636363636363,61.36363636363637,-1 minute,five-way full,100us,100us
+release minus anchor,count,88,88,50.875,38.39659090909091,64.19318181818181,-1 minute,five-way full,1to10,1to10
+release minus anchor,notional_m,88,88,71.48344750000001,47.590583554687505,97.98175598366478,-1 minute,five-way full,1to10,1to10
+release minus anchor,markout_bps,88,12,0.8405865066312805,-0.045015629699786563,1.6567258332577213,-1 minute,five-way full,1to10,1to10
+release minus anchor,arrival,88,88,69.31818181818181,57.95454545454545,79.54545454545455,-1 minute,five-way full,1to10,1to10
+release minus anchor,count,88,88,177.61363636363637,145.896875,208.93238636363637,+1 minute,five-way full,100ms,100ms
+release minus anchor,notional_m,88,88,318.3400904545454,251.74555338778407,389.18192441974435,+1 minute,five-way full,100ms,100ms
+release minus anchor,markout_bps,88,73,0.34679816181839446,-0.39546654046908725,0.9934878544273092,+1 minute,five-way full,100ms,100ms
+release minus anchor,arrival,88,88,14.772727272727273,7.954545454545454,22.727272727272727,+1 minute,five-way full,100ms,100ms
+release minus anchor,count,88,88,-0.25,-1.9204545454545454,1.6139204545454555,+1 minute,five-way full,pre,pre
+release minus anchor,notional_m,88,88,2.951935795454546,-1.5312253430397729,10.645248923295455,+1 minute,five-way full,pre,pre
+release minus anchor,markout_bps,88,16,2.4210795962331724,-1.8417403810137176,6.238080933218165,+1 minute,five-way full,pre,pre
+release minus anchor,arrival,88,88,-6.818181818181818,-21.59090909090909,7.954545454545454,+1 minute,five-way full,pre,pre
+release minus anchor,count,88,88,-6.863636363636363,-9.557102272727272,-4.443181818181818,+1 minute,five-way full,pre,100ms
+release minus anchor,notional_m,88,88,-4.555010625,-11.916919865767046,4.08001640696023,+1 minute,five-way full,pre,100ms
+release minus anchor,markout_bps,88,30,0.6849609205283443,-2.1517851174929556,3.244253124542306,+1 minute,five-way full,pre,100ms
+release minus anchor,arrival,88,88,-44.31818181818182,-55.71022727272726,-31.818181818181817,+1 minute,five-way full,pre,100ms
+release minus anchor,count,88,88,5.193181818181818,3.7386363636363638,6.715909090909091,+1 minute,five-way full,10us,10us
+release minus anchor,notional_m,88,88,106.05369232954546,71.0480410965909,146.43977104545456,+1 minute,five-way full,10us,10us
+release minus anchor,markout_bps,88,0,,,,+1 minute,five-way full,10us,10us
+release minus anchor,arrival,88,88,48.86363636363637,38.63636363636363,59.09090909090909,+1 minute,five-way full,10us,10us
+release minus anchor,count,88,88,5.340909090909091,3.9431818181818183,6.8752840909090915,+1 minute,five-way full,100us,100us
+release minus anchor,notional_m,88,88,106.59297124999999,70.78636604119318,146.10103379687502,+1 minute,five-way full,100us,100us
+release minus anchor,markout_bps,88,2,7.866909155483973,,,+1 minute,five-way full,100us,100us
+release minus anchor,arrival,88,88,52.27272727272727,42.04545454545455,62.5,+1 minute,five-way full,100us,100us
+release minus anchor,count,88,88,50.20454545454545,37.69289772727273,63.023295454545455,+1 minute,five-way full,1to10,1to10
+release minus anchor,notional_m,88,88,70.9618015625,48.29368965411931,99.57526636931817,+1 minute,five-way full,1to10,1to10
+release minus anchor,markout_bps,88,21,-1.5571695228538343,-5.007233394325089,1.0642097648905857,+1 minute,five-way full,1to10,1to10
+release minus anchor,arrival,88,88,57.95454545454545,46.59090909090909,69.31818181818181,+1 minute,five-way full,1to10,1to10
+release minus anchor,count,88,88,175.76136363636363,144.06704545454545,206.95625,+1 day,five-way full,100ms,100ms
+release minus anchor,notional_m,88,88,318.5572138068182,250.11886317897725,392.7854263799716,+1 day,five-way full,100ms,100ms
+release minus anchor,markout_bps,88,79,0.6568826241072728,-0.029700452581484658,1.335901599224117,+1 day,five-way full,100ms,100ms
+release minus anchor,arrival,88,88,7.954545454545454,2.272727272727273,14.772727272727273,+1 day,five-way full,100ms,100ms
+release minus anchor,count,88,88,1.4204545454545454,0.07954545454545454,3.034090909090909,+1 day,five-way full,pre,pre
+release minus anchor,notional_m,88,88,4.241810085227274,0.2962103757102273,11.639210015625002,+1 day,five-way full,pre,pre
+release minus anchor,markout_bps,88,9,2.343529527576038,,,+1 day,five-way full,pre,pre
+release minus anchor,arrival,88,88,9.090909090909092,-4.545454545454546,23.863636363636363,+1 day,five-way full,pre,pre
+release minus anchor,count,88,88,-8.715909090909092,-13.739772727272726,-4.897443181818181,+1 day,five-way full,pre,100ms
+release minus anchor,notional_m,88,88,-4.337887272727272,-12.694143973011363,4.550992868607959,+1 day,five-way full,pre,100ms
+release minus anchor,markout_bps,88,30,1.1712199910473962,-0.8985240157010677,3.2009608507311107,+1 day,five-way full,pre,100ms
+release minus anchor,arrival,88,88,-51.13636363636363,-62.5,-38.63636363636363,+1 day,five-way full,pre,100ms
+release minus anchor,count,88,88,5.193181818181818,3.772727272727273,6.795454545454546,+1 day,five-way full,10us,10us
+release minus anchor,notional_m,88,88,106.05369232954546,71.64869761789771,145.21480898863638,+1 day,five-way full,10us,10us
+release minus anchor,markout_bps,88,0,,,,+1 day,five-way full,10us,10us
+release minus anchor,arrival,88,88,48.86363636363637,38.63636363636363,59.09090909090909,+1 day,five-way full,10us,10us
+release minus anchor,count,88,88,5.363636363636363,3.9431818181818183,6.863636363636363,+1 day,five-way full,100us,100us
+release minus anchor,notional_m,88,88,106.59783397727274,69.73812968039773,146.15037827698868,+1 day,five-way full,100us,100us
+release minus anchor,markout_bps,88,0,,,,+1 day,five-way full,100us,100us
+release minus anchor,arrival,88,88,54.54545454545455,44.31818181818182,64.77272727272727,+1 day,five-way full,100us,100us
+release minus anchor,count,88,88,49.36363636363637,36.46590909090909,63.18295454545455,+1 day,five-way full,1to10,1to10
+release minus anchor,notional_m,88,88,69.7283219034091,46.15098738707387,96.30233741051136,+1 day,five-way full,1to10,1to10
+release minus anchor,markout_bps,88,35,0.5406034829834209,-0.2805268633653623,1.3091866034959843,+1 day,five-way full,1to10,1to10
+release minus anchor,arrival,88,88,35.22727272727273,22.727272727272727,47.72727272727273,+1 day,five-way full,1to10,1to10
+release minus anchor,count,88,88,170.39772727272728,138.57642045454546,202.2286931818182,+7 days,five-way full,100ms,100ms
+release minus anchor,notional_m,88,88,313.88951460227275,244.53064117897728,387.23301216548293,+7 days,five-way full,100ms,100ms
+release minus anchor,markout_bps,88,82,0.11892194690710932,-0.6904057201092783,0.8226245792695087,+7 days,five-way full,100ms,100ms
+release minus anchor,arrival,88,88,4.545454545454546,0.0,10.227272727272727,+7 days,five-way full,100ms,100ms
+release minus anchor,count,88,88,1.125,-0.25,2.647727272727273,+7 days,five-way full,pre,pre
+release minus anchor,notional_m,88,88,3.7303061647727276,-0.45938574076704547,11.07837257102273,+7 days,five-way full,pre,pre
+release minus anchor,markout_bps,88,13,3.1064188243878497,-0.6499713888997709,7.246747824911478,+7 days,five-way full,pre,pre
+release minus anchor,arrival,88,88,2.272727272727273,-12.5,17.045454545454547,+7 days,five-way full,pre,pre
+release minus anchor,count,88,88,-14.079545454545455,-17.751136363636363,-10.409090909090908,+7 days,five-way full,pre,100ms
+release minus anchor,notional_m,88,88,-9.005586477272727,-16.531808357244316,1.0369972514204577,+7 days,five-way full,pre,100ms
+release minus anchor,markout_bps,88,31,0.1671683899413342,-2.162539527746134,2.558593270233776,+7 days,five-way full,pre,100ms
+release minus anchor,arrival,88,88,-54.54545454545455,-65.9090909090909,-43.18181818181818,+7 days,five-way full,pre,100ms
+release minus anchor,count,88,88,5.193181818181818,3.8181818181818183,6.738636363636363,+7 days,five-way full,10us,10us
+release minus anchor,notional_m,88,88,106.05369232954546,70.29706783380682,145.98796533948865,+7 days,five-way full,10us,10us
+release minus anchor,markout_bps,88,0,,,,+7 days,five-way full,10us,10us
+release minus anchor,arrival,88,88,48.86363636363637,38.63636363636363,59.09090909090909,+7 days,five-way full,10us,10us
+release minus anchor,count,88,88,5.318181818181818,3.8863636363636362,6.818181818181818,+7 days,five-way full,100us,100us
+release minus anchor,notional_m,88,88,106.581550625,69.97166727698863,144.88098524573863,+7 days,five-way full,100us,100us
+release minus anchor,markout_bps,88,1,-12.51851800056498,,,+7 days,five-way full,100us,100us
+release minus anchor,arrival,88,88,51.13636363636363,39.77272727272727,62.5,+7 days,five-way full,100us,100us
+release minus anchor,count,88,88,46.68181818181818,33.613352272727276,61.05738636363636,+7 days,five-way full,1to10,1to10
+release minus anchor,notional_m,88,88,67.73131448863636,43.990122669034086,94.85567938920457,+7 days,five-way full,1to10,1to10
+release minus anchor,markout_bps,88,38,-0.1502551781169271,-2.326686915109069,1.5811431891419632,+7 days,five-way full,1to10,1to10
+release minus anchor,arrival,88,88,25.0,11.363636363636363,38.63636363636363,+7 days,five-way full,1to10,1to10
+release minus anchor,count,66,66,184.13636363636363,149.13522727272726,218.63939393939393,-1 day,five-way later common,100ms,100ms
+release minus anchor,notional_m,66,66,349.70382791666674,269.3744979895833,432.37902239015153,-1 day,five-way later common,100ms,100ms
+release minus anchor,markout_bps,66,57,0.5766691736773154,-0.3428852931646518,1.4095626468195015,-1 day,five-way later common,100ms,100ms
+release minus anchor,arrival,66,66,9.090909090909092,1.5151515151515151,18.181818181818183,-1 day,five-way later common,100ms,100ms
+release minus anchor,count,66,66,-0.7878787878787878,-2.8333333333333335,1.0454545454545454,-1 day,five-way later common,pre,pre
+release minus anchor,notional_m,66,66,-0.8651087878787876,-2.985137342803031,0.7974187045454547,-1 day,five-way later common,pre,pre
+release minus anchor,markout_bps,66,10,6.313038064066191,1.217397019410825,11.989361644165886,-1 day,five-way later common,pre,pre
+release minus anchor,arrival,66,66,-3.0303030303030303,-19.696969696969695,13.636363636363637,-1 day,five-way later common,pre,pre
+release minus anchor,count,66,66,-14.742424242424242,-21.257954545454545,-9.590151515151513,-1 day,five-way later common,pre,100ms
+release minus anchor,notional_m,66,66,-14.891867159090907,-23.59180282102273,-8.052558569128788,-1 day,five-way later common,pre,100ms
+release minus anchor,markout_bps,66,22,1.3259475578274549,-0.8165210146844342,3.58523489166397,-1 day,five-way later common,pre,100ms
+release minus anchor,arrival,66,66,-51.515151515151516,-65.15151515151516,-37.878787878787875,-1 day,five-way later common,pre,100ms
+release minus anchor,count,66,66,6.893939393939394,5.136363636363637,8.757575757575758,-1 day,five-way later common,10us,10us
+release minus anchor,notional_m,66,66,141.3986297727273,96.75631756628789,190.77008445833334,-1 day,five-way later common,10us,10us
+release minus anchor,markout_bps,66,0,,,,-1 day,five-way later common,10us,10us
+release minus anchor,arrival,66,66,63.63636363636363,51.515151515151516,74.24242424242425,-1 day,five-way later common,10us,10us
+release minus anchor,count,66,66,6.924242424242424,5.212121212121212,8.727272727272727,-1 day,five-way later common,100us,100us
+release minus anchor,notional_m,66,66,141.406115530303,94.48262864015152,190.23033753219698,-1 day,five-way later common,100us,100us
+release minus anchor,markout_bps,66,1,-3.348839693863832,,,-1 day,five-way later common,100us,100us
+release minus anchor,arrival,66,66,63.63636363636363,51.515151515151516,74.24242424242425,-1 day,five-way later common,100us,100us
+release minus anchor,count,66,66,48.63636363636363,35.2719696969697,62.94053030303031,-1 day,five-way later common,1to10,1to10
+release minus anchor,notional_m,66,66,60.75172200757576,44.04295498295454,80.02765800094696,-1 day,five-way later common,1to10,1to10
+release minus anchor,markout_bps,66,29,0.6879633054911224,-2.1738386066089417,3.182603958272714,-1 day,five-way later common,1to10,1to10
+release minus anchor,arrival,66,66,31.818181818181817,16.666666666666668,46.96969696969697,-1 day,five-way later common,1to10,1to10
+release minus anchor,count,66,66,197.25757575757575,162.27083333333334,232.53295454545454,-1 minute,five-way later common,100ms,100ms
+release minus anchor,notional_m,66,66,362.6935579924243,282.22402953977274,444.0792851325758,-1 minute,five-way later common,100ms,100ms
+release minus anchor,markout_bps,66,49,0.3505103440648749,-0.4656846759984256,1.1207132799368489,-1 minute,five-way later common,100ms,100ms
+release minus anchor,arrival,66,66,16.666666666666668,6.0606060606060606,27.272727272727273,-1 minute,five-way later common,100ms,100ms
+release minus anchor,count,66,66,0.7272727272727273,-0.5454545454545454,2.106060606060606,-1 minute,five-way later common,pre,pre
+release minus anchor,notional_m,66,66,0.13520992424242434,-1.383177865530303,1.4422076306818181,-1 minute,five-way later common,pre,pre
+release minus anchor,markout_bps,66,3,2.0968143858087367,,,-1 minute,five-way later common,pre,pre
+release minus anchor,arrival,66,66,15.151515151515152,0.0,30.303030303030305,-1 minute,five-way later common,pre,pre
+release minus anchor,count,66,66,-1.621212121212121,-3.0606060606060606,-0.09090909090909091,-1 minute,five-way later common,pre,100ms
+release minus anchor,notional_m,66,66,-1.9021370833333333,-4.569898136363636,0.08145099526515147,-1 minute,five-way later common,pre,100ms
+release minus anchor,markout_bps,66,16,2.445184926238266,-0.14956956448263248,5.269016038924243,-1 minute,five-way later common,pre,100ms
+release minus anchor,arrival,66,66,-43.93939393939394,-59.12878787878787,-27.272727272727273,-1 minute,five-way later common,pre,100ms
+release minus anchor,count,66,66,6.878787878787879,5.151136363636364,8.742803030303032,-1 minute,five-way later common,10us,10us
+release minus anchor,notional_m,66,66,141.3931788636364,96.72152447348483,189.74130946022726,-1 minute,five-way later common,10us,10us
+release minus anchor,markout_bps,66,1,-0.7774766483797626,,,-1 minute,five-way later common,10us,10us
+release minus anchor,arrival,66,66,62.121212121212125,50.0,74.24242424242425,-1 minute,five-way later common,10us,10us
+release minus anchor,count,66,66,6.878787878787879,5.121212121212121,8.757575757575758,-1 minute,five-way later common,100us,100us
+release minus anchor,notional_m,66,66,141.38699583333334,97.04202655681817,191.42583386174243,-1 minute,five-way later common,100us,100us
+release minus anchor,markout_bps,66,3,1.3819618209529938,,,-1 minute,five-way later common,100us,100us
+release minus anchor,arrival,66,66,59.09090909090909,46.96969696969697,71.21212121212122,-1 minute,five-way later common,100us,100us
+release minus anchor,count,66,66,51.57575757575758,37.02878787878788,65.75795454545454,-1 minute,five-way later common,1to10,1to10
+release minus anchor,notional_m,66,66,62.80605204545455,45.24090802083334,81.9932218068182,-1 minute,five-way later common,1to10,1to10
+release minus anchor,markout_bps,66,9,0.6705493463820655,,,-1 minute,five-way later common,1to10,1to10
+release minus anchor,arrival,66,66,71.21212121212122,59.09090909090909,81.85606060606074,-1 minute,five-way later common,1to10,1to10
+release minus anchor,count,66,66,190.9848484848485,156.5905303030303,226.62689393939397,+1 minute,five-way later common,100ms,100ms
+release minus anchor,notional_m,66,66,356.6923871969697,278.46517313446975,437.6914072717803,+1 minute,five-way later common,100ms,100ms
+release minus anchor,markout_bps,66,54,0.008297296586788875,-0.9301094385268566,0.841724669548754,+1 minute,five-way later common,100ms,100ms
+release minus anchor,arrival,66,66,16.666666666666668,9.090909090909092,25.757575757575758,+1 minute,five-way later common,100ms,100ms
+release minus anchor,count,66,66,-0.6515151515151515,-2.1363636363636362,0.8484848484848485,+1 minute,five-way later common,pre,pre
+release minus anchor,notional_m,66,66,-0.5440223484848485,-2.3913988484848487,0.8738012556818185,+1 minute,five-way later common,pre,pre
+release minus anchor,markout_bps,66,12,3.28008228834794,0.0016280228744782314,6.555130309810891,+1 minute,five-way later common,pre,pre
+release minus anchor,arrival,66,66,-9.090909090909092,-25.757575757575758,7.575757575757576,+1 minute,five-way later common,pre,pre
+release minus anchor,count,66,66,-7.893939393939394,-10.621212121212121,-5.484469696969695,+1 minute,five-way later common,pre,100ms
+release minus anchor,notional_m,66,66,-7.90330787878788,-13.885758160984848,-3.8772072585227275,+1 minute,five-way later common,pre,100ms
+release minus anchor,markout_bps,66,21,1.3867655712813693,-1.0273626395869224,3.852458078894312,+1 minute,five-way later common,pre,100ms
+release minus anchor,arrival,66,66,-43.93939393939394,-57.57575757575758,-28.78787878787879,+1 minute,five-way later common,pre,100ms
+release minus anchor,count,66,66,6.893939393939394,5.196969696969697,8.651515151515152,+1 minute,five-way later common,10us,10us
+release minus anchor,notional_m,66,66,141.3986297727273,95.35317900568182,189.87134747916667,+1 minute,five-way later common,10us,10us
+release minus anchor,markout_bps,66,0,,,,+1 minute,five-way later common,10us,10us
+release minus anchor,arrival,66,66,63.63636363636363,51.515151515151516,74.24242424242425,+1 minute,five-way later common,10us,10us
+release minus anchor,count,66,66,6.909090909090909,5.181439393939394,8.712121212121213,+1 minute,five-way later common,100us,100us
+release minus anchor,notional_m,66,66,141.40159946969695,95.3044234621212,190.1195317159091,+1 minute,five-way later common,100us,100us
+release minus anchor,markout_bps,66,2,7.866909155483973,,,+1 minute,five-way later common,100us,100us
+release minus anchor,arrival,66,66,62.121212121212125,50.0,74.24242424242425,+1 minute,five-way later common,100us,100us
+release minus anchor,count,66,66,50.71212121212121,37.46818181818182,64.9094696969697,+1 minute,five-way later common,1to10,1to10
+release minus anchor,notional_m,66,66,62.19151765151516,44.55944637121212,81.58599282670455,+1 minute,five-way later common,1to10,1to10
+release minus anchor,markout_bps,66,17,-2.5580470070340557,-6.5622435006387185,0.3636755836843495,+1 minute,five-way later common,1to10,1to10
+release minus anchor,arrival,66,66,57.57575757575758,43.93939393939394,69.6969696969697,+1 minute,five-way later common,1to10,1to10
+release minus anchor,count,66,66,188.95454545454547,153.87575757575758,224.3030303030303,+1 day,five-way later common,100ms,100ms
+release minus anchor,notional_m,66,66,355.56260693181815,272.9930464592803,439.10896640719693,+1 day,five-way later common,100ms,100ms
+release minus anchor,markout_bps,66,60,0.7966578358966635,-0.09219314811873136,1.6666522495718432,+1 day,five-way later common,100ms,100ms
+release minus anchor,arrival,66,66,6.0606060606060606,0.0,13.636363636363637,+1 day,five-way later common,100ms,100ms
+release minus anchor,count,66,66,0.9545454545454546,-0.22727272727272727,2.303030303030303,+1 day,five-way later common,pre,pre
+release minus anchor,notional_m,66,66,0.8161059090909091,0.11181902840909087,1.7765718238636365,+1 day,five-way later common,pre,pre
+release minus anchor,markout_bps,66,6,1.8437925996398452,,,+1 day,five-way later common,pre,pre
+release minus anchor,arrival,66,66,10.606060606060606,-6.0606060606060606,27.272727272727273,+1 day,five-way later common,pre,pre
+release minus anchor,count,66,66,-9.924242424242424,-16.651515151515152,-5.529924242424241,+1 day,five-way later common,pre,100ms
+release minus anchor,notional_m,66,66,-9.033088143939395,-16.89225231439394,-3.551288121212121,+1 day,five-way later common,pre,100ms
+release minus anchor,markout_bps,66,22,1.5245333672713206,-0.8650322176002874,3.9452197147100367,+1 day,five-way later common,pre,100ms
+release minus anchor,arrival,66,66,-54.54545454545455,-68.18181818181819,-39.39393939393939,+1 day,five-way later common,pre,100ms
+release minus anchor,count,66,66,6.893939393939394,5.19659090909091,8.772727272727273,+1 day,five-way later common,10us,10us
+release minus anchor,notional_m,66,66,141.3986297727273,94.43005666666666,189.89798356818181,+1 day,five-way later common,10us,10us
+release minus anchor,markout_bps,66,0,,,,+1 day,five-way later common,10us,10us
+release minus anchor,arrival,66,66,63.63636363636363,51.515151515151516,74.24242424242425,+1 day,five-way later common,10us,10us
+release minus anchor,count,66,66,6.9393939393939394,5.25719696969697,8.773106060606063,+1 day,five-way later common,100us,100us
+release minus anchor,notional_m,66,66,141.4080831060606,94.98566881439393,191.3889268693182,+1 day,five-way later common,100us,100us
+release minus anchor,markout_bps,66,0,,,,+1 day,five-way later common,100us,100us
+release minus anchor,arrival,66,66,65.15151515151516,54.54545454545455,75.75757575757575,+1 day,five-way later common,100us,100us
+release minus anchor,count,66,66,50.015151515151516,36.18143939393939,64.6375,+1 day,five-way later common,1to10,1to10
+release minus anchor,notional_m,66,66,61.03476488636363,42.94806365056818,80.19794346685607,+1 day,five-way later common,1to10,1to10
+release minus anchor,markout_bps,66,27,0.7832353710053466,-0.2388794077050087,1.7265052527202915,+1 day,five-way later common,1to10,1to10
+release minus anchor,arrival,66,66,37.878787878787875,24.242424242424242,53.03030303030303,+1 day,five-way later common,1to10,1to10
+release minus anchor,count,66,66,185.3181818181818,150.31742424242424,220.5155303030303,+7 days,five-way later common,100ms,100ms
+release minus anchor,notional_m,66,66,352.49498825757576,269.13395069223486,436.38715550378794,+7 days,five-way later common,100ms,100ms
+release minus anchor,markout_bps,66,60,-0.10417624899272311,-1.1440040226466444,0.8027552913973418,+7 days,five-way later common,100ms,100ms
+release minus anchor,arrival,66,66,6.0606060606060606,0.0,13.636363636363637,+7 days,five-way later common,100ms,100ms
+release minus anchor,count,66,66,0.5,-1.0151515151515151,1.9848484848484849,+7 days,five-way later common,pre,pre
+release minus anchor,notional_m,66,66,0.30664609848484853,-1.1765073929924241,1.5394465445075756,+7 days,five-way later common,pre,pre
+release minus anchor,markout_bps,66,9,3.478233722145939,,,+7 days,five-way later common,pre,pre
+release minus anchor,arrival,66,66,0.0,-16.666666666666668,16.666666666666668,+7 days,five-way later common,pre,pre
+release minus anchor,count,66,66,-13.56060606060606,-17.106439393939393,-10.257196969696968,+7 days,five-way later common,pre,100ms
+release minus anchor,notional_m,66,66,-12.100706818181818,-19.22852316003788,-6.560200325757575,+7 days,five-way later common,pre,100ms
+release minus anchor,markout_bps,66,22,0.9819422280154696,-1.197518305195863,3.5122331432740603,+7 days,five-way later common,pre,100ms
+release minus anchor,arrival,66,66,-54.54545454545455,-68.18181818181819,-40.90909090909091,+7 days,five-way later common,pre,100ms
+release minus anchor,count,66,66,6.893939393939394,5.181818181818182,8.697348484848487,+7 days,five-way later common,10us,10us
+release minus anchor,notional_m,66,66,141.3986297727273,96.24042968181818,190.03997099999998,+7 days,five-way later common,10us,10us
+release minus anchor,markout_bps,66,0,,,,+7 days,five-way later common,10us,10us
+release minus anchor,arrival,66,66,63.63636363636363,51.515151515151516,75.75757575757575,+7 days,five-way later common,10us,10us
+release minus anchor,count,66,66,6.878787878787879,5.136363636363637,8.727651515151516,+7 days,five-way later common,100us,100us
+release minus anchor,notional_m,66,66,141.38637196969694,96.10397164583334,191.26793695454546,+7 days,five-way later common,100us,100us
+release minus anchor,markout_bps,66,1,-12.51851800056498,,,+7 days,five-way later common,100us,100us
+release minus anchor,arrival,66,66,60.60606060606061,46.96969696969697,74.24242424242425,+7 days,five-way later common,100us,100us
+release minus anchor,count,66,66,48.0,33.78787878787879,62.775000000000006,+7 days,five-way later common,1to10,1to10
+release minus anchor,notional_m,66,66,59.89459340909091,41.77906796496212,80.03693840056819,+7 days,five-way later common,1to10,1to10
+release minus anchor,markout_bps,66,29,-0.45965571477391476,-3.3392354593263454,1.6771489471152465,+7 days,five-way later common,1to10,1to10
+release minus anchor,arrival,66,66,25.757575757575758,10.56818181818183,42.42424242424242,+7 days,five-way later common,1to10,1to10

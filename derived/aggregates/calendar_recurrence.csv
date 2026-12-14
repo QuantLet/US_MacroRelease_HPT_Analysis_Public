@@ -1,0 +1,4 @@
+period,release_dates,release_records,release_active,paired_dates,paired_release_records,paired_release_active,control_anchors,zero_control_anchors,control_records,control_active,control_max_records,control_max_dates
+all,142,908,80,140,896,79,648,645,12,3,22,13
+before 2021,36,11,2,36,11,2,166,166,0,0,20,6
+from 2021,106,897,78,104,885,77,482,479,12,3,18,11
