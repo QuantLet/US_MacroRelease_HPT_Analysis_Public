@@ -68,6 +68,19 @@ def execute(run, *command):
     subprocess.run([sys.executable, "-B", *command], cwd=run, env=env, check=True)
 
 
+def analyze_transmission(run):
+    source_args = (
+        "--ledger", str(RESULTS / "trade_ledger.csv.gz"),
+        "--event-index", str(RESULTS / "event_index.csv"),
+        "--fx", "inputs/ecb_reference_rates_2019_2025.csv",
+        "--output", str(RESULTS),
+    )
+    script = "revision/draft3/cross_venue_transmission.py"
+    execute(run, script, *source_args)
+    execute(run, script, *source_args, "--all-active-equity", "--permutations", "49999")
+    execute(run, "revision/draft3/distributed_lag_transmission.py", *source_args)
+
+
 def verify_tables(tables):
     expected = json.loads((ROOT / "table_checksums.json").read_text())
     actual = {path.name: sha256(path.read_bytes()).hexdigest() for path in tables.glob("*.tex")}
@@ -121,6 +134,7 @@ def main():
     (submission / "figures/draft3").mkdir(parents=True)
     if input_sources:
         execute(run, "revision/draft3/executions.py")
+        analyze_transmission(run)
         execute(run, "revision/draft3/legacy_continuation.py")
         for stage_name in ("benchmarks", "breaks", "models"):
             execute(run, "revision/draft3/timing_evidence.py", str(RESULTS / "timing_runs"),
@@ -134,6 +148,7 @@ def main():
                 "from manuscript_timing_tables import timing_model, change_points; "
                 "timing_model(plot=False); change_points()")
         execute(run, "revision/draft3/render_aggregate_figures.py")
+    execute(run, "revision/draft3/transmission_tables.py")
     apply(tables)
     collect_exhibits(run, full=bool(input_sources))
 

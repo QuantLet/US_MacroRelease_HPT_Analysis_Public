@@ -29,6 +29,7 @@
   "legacy_price_continuation.tex": "d1efb785c2ec93b9eea8de9f3f3036f7e7ade960c0edd11ebeb005b26c7820fc",
   "markouts.tex": "8e01c39b70100ca84a7572ba77298d2a0333478fb34797a8190f523da0eee10a",
   "mirrored.tex": "2d824bff53c7240b22da15501cd1e7e4eacb09e0e5079964e6fd00f9defa9557",
+  "mixture_peaks.tex": "a18b45626f966f14af51c31465ee6e36588b602f722297867e6b5b2a3f45b4ea",
   "model_validation.tex": "3786ad965dabba08c3f00f688cb7de0fc21f69bea6bbf8c7d2e8f5db258579f0",
   "modes.tex": "7bdec969568f4e70827fb3f943543cff7588afde5d86b2f63f225f70646ad26e",
   "placebo.tex": "0dc4eb9786610c2ec5acef9fff1e7a5073f00c7df54aa18737fb4ae9564a0892",
@@ -38,5 +39,7 @@
   "surprise_checks.tex": "79235c488a286e52af6285d0c3249a28a655e4cb65e38ee5c27d3104df70d637",
   "timing_samples.tex": "989b72aada645c9468613b1779daf00baad48c7cc75726a5d6bb1a341ae725aa",
   "timing_scores.tex": "0f10ab1063f6cb75e0a0c685920338d4b22ae68fb76fa0705c837b5d1d5d7f91",
-  "timing_sensitivity.tex": "08d0f504a00191bb7f70d8250260361c5edf956ecb5c65ba1ac8c3ba4513f42a"
+  "timing_sensitivity.tex": "08d0f504a00191bb7f70d8250260361c5edf956ecb5c65ba1ac8c3ba4513f42a",
+  "transmission.tex": "b7598a327c4e0d59c58d624983c0c07dfc5e0594445f2d0b29b488621875492b",
+  "transmission_timing.tex": "041ffbe175626e63d6fd977cfb56057247f7d28dbf8f83617f2dafaf407c9fe5"
 }
