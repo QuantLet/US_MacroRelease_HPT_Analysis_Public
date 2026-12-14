@@ -76,3 +76,9 @@ CSV files are under **derived/aggregates/**. Table and figure dependencies are l
 | timing_poisson_gains.csv | sample, model, gain, ci_low, ci_high |
 | timing_scores.csv | sample, model, key, pooled, event_mean, tv, mixture_gain, ci_low, ci_high, test_dates, test_releases, test_executions, zero_bins_occupied |
 | timing_sensitivity.csv | sample, K, fitted_K, pooled, event_mean, tv, gain_vs_selected, ci_low, ci_high, test_dates, test_executions, training_grad_norm, training_min_ess, training_warnings, engine_converged, refresh_converged |
+
+## Cross-venue transmission aggregates
+
+- \`direction_results.csv\` gives sign-agreement counts and date denominators by CME horizon, Eurex window, and notional convention. The manuscript table uses \`eur_notional\`. It includes the full eligible comparison, the opposite early Eurex flow subset, and the no-early-Eurex-trade subset.
+- \`lag_139_results.csv\` gives aggregate lag shares, relative excess, nominal and scan-adjusted p-values, date coverage, permutation design, and seed for the 139 jointly active equity releases. Dates without a qualifying pair contribute zero pairs.
+- \`distributed_lag_results.csv\` gives cluster-robust joint tests over lags from 1 to 60 ms and sample sizes for the count models. \`distributed_lag_curve.csv\` gives the estimated effects and 95% simultaneous confidence bands by lag. No row identifies a release or an execution.

@@ -1,0 +1,4 @@
+specification,release_dates,observations,eurex_executions,cme_price_changes,cme_dates_with_price_changes,clustered_wald_f,numerator_df,denominator_df,joint_p,largest_estimated_lag_ms,largest_estimated_rate_change_pct,any_95pct_simultaneous_band_excludes_zero
+primary,139,13900,8204,12535,138,2.3363948348835573,4,138,0.05846404680481049,32,0.49783421491815416,False
+only_cme_changes_in_first_10ms,139,13900,8204,2967,134,1.6898394104874805,4,138,0.15579124398357558,25,0.7314917191306385,False
+without_eurex_history,139,13900,8204,12535,138,2.686288904460916,4,138,0.03389435280950915,34,0.820489861829036,False
